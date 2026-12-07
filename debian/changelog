@@ -1,3 +1,16 @@
+mutt (2.2.13-1+deb13u2) trixie-security; urgency=medium
+
+  * CVE-2026-107570 (Closes: #1150407)
+
+ -- Moritz Mühlenhoff <jmm@debian.org>  Fri, 09 Oct 2026 20:03:14 +0200
+
+mutt (2.2.13-1+deb13u1) trixie; urgency=medium
+
+  * CVE-2026-43859 CVE-2026-43860 CVE-2026-43861 CVE-2026-43862
+    CVE-2026-43863 CVE-2026-43864 (Closes: #1135699)
+
+ -- Moritz Mühlenhoff <jmm@debian.org>  Thu, 11 Jun 2026 23:05:00 +0200
+
 mutt (2.2.13-1) unstable; urgency=medium
 
   * New upstream release.
